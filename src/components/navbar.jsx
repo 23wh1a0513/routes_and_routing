@@ -1,0 +1,29 @@
+import React from 'react'
+
+const navbar = () => {
+  return (
+    <div>
+        <nav>
+            <ul>
+                <li>
+                    <Link to ='/dashboard'>
+                    Dashboard
+                </Link>
+                </li>
+                <li>
+                    <Link to ='/profile'>
+                    Profile
+                </Link>
+                </li>
+                <li>
+                    <Link to ='/login'>
+                    Logout
+                </Link>
+                </li>
+            </ul>
+        </nav>
+    </div>
+  )
+}
+
+export default navbar
